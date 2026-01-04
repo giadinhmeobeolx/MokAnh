@@ -1,4 +1,4 @@
-import sanpham2 from '@images/sanpham2.jpg';
+import sanpham from '@images/sanpham.jpg';
 import sanpham4 from '@images/sanpham4.jpg';
 import React from 'react';
 
@@ -63,7 +63,7 @@ const Benefits: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="relative overflow-hidden rounded-3xl h-64 shadow-lg group">
           <img 
-            src={sanpham2}
+            src={sanpham}
             alt="Thưởng thức trà" 
             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
           />

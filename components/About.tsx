@@ -1,5 +1,6 @@
 
 import React from 'react';
+import sanpham2 from '@images/sanpham2.jpg';
 import sanpham3 from '@images/sanpham3.jpg';
 
 const About: React.FC = () => {
@@ -11,7 +12,7 @@ const About: React.FC = () => {
           <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-orange-100 rounded-full z-0"></div>
           <div className="grid grid-cols-2 gap-4 relative z-10">
             <img 
-              src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&q=80&w=800" 
+              src={sanpham2}
               alt="Sản phẩm Mok Anh" 
               className="w-full rounded-2xl shadow-xl border-4 border-white"
             />
