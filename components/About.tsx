@@ -1,5 +1,6 @@
 
 import React from 'react';
+import sanpham3 from '@images/sanpham3.jpg';
 
 const About: React.FC = () => {
   return (
@@ -15,7 +16,7 @@ const About: React.FC = () => {
               className="w-full rounded-2xl shadow-xl border-4 border-white"
             />
             <img 
-              src="https://images.unsplash.com/photo-1589733429478-c560c24b0b92?auto=format&fit=crop&q=80&w=800" 
+              src={sanpham3}
               alt="Mật ong rừng" 
               className="w-full rounded-2xl shadow-xl border-4 border-white mt-8"
             />

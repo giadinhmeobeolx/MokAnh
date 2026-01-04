@@ -1,5 +1,6 @@
 
 import React from 'react';
+import hinhbia from '@images/hinhbia.jpg';
 
 interface HeroProps {
   onNavigate: (view: string) => void;
@@ -14,7 +15,7 @@ const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
           {/* Khung ảnh chính */}
           <div className="relative overflow-hidden rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-amber-50">
             <img 
-              src="images/hinh-bia.jpg" 
+              src={hinhbia}
               alt="Mok Anh - Gừng Non Sấy Dẻo Mật Ong" 
               className="w-full h-auto object-cover transform transition-transform duration-1000 group-hover:scale-[1.02]"
             />
